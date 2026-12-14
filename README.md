@@ -10,7 +10,7 @@
 
 <!-- Real-time Typing Subtitle (Tokyo Night Neon) -->
 <a href="https://bhumitg07205.github.io/New-Portfolio/">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=18&duration=2400&pause=1000&color=7DCFFF&center=true&vCenter=true&width=860&height=42&lines=Dual-Threat+Engineer+%E2%80%94+Distributed+Systems+%C3%97+Computer+Vision+AI;Creator+of+GeTin-Atithi+%E2%80%A2+Campus+IoT+Security+Platform+(Play+Store+Live);Architect+of+Pilot+Smart+Parking+%E2%80%A2+YOLOv8+%2B+TrOCR+Vision+(%3C2s+Latency);6%2B+IEEE%2FJournal+Papers+%E2%80%A2+Patent-Pending+MAW-Gen+Steganography;Quantum+ML+(PennyLane)+%E2%80%A2+Medical+Image+AI+at+90%25%2B+Accuracy;RAG+System+%40+Mahindra+%E2%86%92+-30%25+Issue+Resolution+Time;200%2B+LeetCode+Problems+Conquered+%E2%80%A2+Production+Resilience" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=18&duration=2400&pause=1000&color=7DCFFF&center=true&vCenter=true&width=860&height=42&lines=Dual-Threat+Engineer+%E2%80%94+Distributed+Systems+%C3%97+Computer+Vision+AI;Creator+of+GeTin-Atithi+%E2%80%A2+Campus+IoT+Security+Platform+(Play+Store+&+App+Store+Live);Architect+of+Pilot+Smart+Parking+%E2%80%A2+YOLOv8+%2B+TrOCR+Vision+(%3C2s+Latency);6%2B+IEEE%2FJournal+Papers+%E2%80%A2+Patent-Pending+MAW-Gen+Steganography;Quantum+ML+(PennyLane)+%E2%80%A2+Medical+Image+AI+at+90%25%2B+Accuracy;RAG+System+%40+Mahindra+%E2%86%92+-30%25+Issue+Resolution+Time;400%2B+LeetCode+Problems+Conquered+%E2%80%A2+Production+Resilience" alt="Typing SVG" />
 </a>
 
 <p align="center">
